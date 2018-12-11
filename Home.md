@@ -11,3 +11,4 @@
 * Add concept of iron mines, gold mines, copper mines or combine them all into one big mine structure that can be upgraded and you can tell the workers in the mine which ore to mine.
 * Workshop allows you to upgrade buildings and tools. (could be split into many buildings e.g. black smith, wood workshop)
 * Expand on the UIs adding shops, upgrades for different structures and units.
+* Worker attack, mine, chop, walk animations.
