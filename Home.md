@@ -12,3 +12,7 @@
 * Workshop allows you to upgrade buildings and tools. (could be split into many buildings e.g. black smith, wood workshop)
 * Expand on the UIs adding shops, upgrades for different structures and units.
 * Worker attack, mine, chop, walk animations.
+* Enemies linger in the world.
+
+### Crazy Ideas
+* Multiplayer (MMO?)
