@@ -4,4 +4,5 @@ Workers currently gather wood from a single tree for x seconds and gather it bac
 
 ### Planned Features
 
-Eventually trees will hold X wood, workers can only hold so much resources before they bring it all back to base.
+* Eventually trees will hold X wood, workers can only hold so much resources before they bring it all back to base.
+* Workers (now called peasants or something of the same idea) can be assigned different jobs. e.g. mining, chopping, hunting
