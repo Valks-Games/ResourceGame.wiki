@@ -8,3 +8,4 @@
 
 * Eventually trees will hold X wood, workers can only hold so much resources before they bring it all back to base.
 * Workers (now called peasants or something of the same idea) can be assigned different jobs. e.g. mining, chopping, hunting
+* Add concept of iron mines, gold mines, copper mines or combine them all into one big mine structure that can be upgraded and you can tell the workers in the mine which ore to mine.
