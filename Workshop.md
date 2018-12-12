@@ -1,0 +1,1 @@
+Allows you to craft various different craftables.
